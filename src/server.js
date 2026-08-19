@@ -35,7 +35,7 @@ const app = express();
 /* MIDDLEWARE */
 
 app.use(cors({
-    origin: "https://https://shopeeeeeee.netlify.app/",
+    origin: "https://shopeeeeeee.netlify.app/",
     methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
     credentials: true
