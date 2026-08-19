@@ -34,9 +34,14 @@ const app = express();
 
 /* MIDDLEWARE */
 
-app.use(
-    cors()
-);
+app.use(cors({
+    origin: "https://kaleidoscopic-torte-cb3b58.netlify.app",
+    methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"],
+    credentials: true
+}));
+
+app.options("*", cors());
 
 app.use(
     express.json()
