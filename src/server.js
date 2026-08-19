@@ -35,7 +35,7 @@ const app = express();
 /* MIDDLEWARE */
 
 app.use(cors({
-    origin: "https://kaleidoscopic-torte-cb3b58.netlify.app",
+    origin: "https://https://shopeeeeeee.netlify.app/",
     methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
     credentials: true
